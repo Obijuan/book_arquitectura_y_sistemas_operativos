@@ -9,3 +9,9 @@
 
 [PARTE I: La máquina desnuda](Parte-I/portada/index.md)
 [Lección 1: Símplez](Parte-I/Lección-01-simplez/index.md)
+
+---
+
+[APENDICES](Apendices/portada/index.md)
+[Apéndice A: Codificación, sistemas de numeración y aritmética binaria](Apendices/Apendice-A/index.md)
+
