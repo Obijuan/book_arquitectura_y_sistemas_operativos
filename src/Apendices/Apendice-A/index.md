@@ -43,7 +43,7 @@ En general, para codificar en binario un conjunto de $m$ símbolos con un códig
 
 ### Codificación de caracteres
 
-En nuestra cultura se utilizan alrededor de cien símbolos para la comunicación escrita, o **caracteres**, contando dígitos decimales, letras mayúsculas y minúsculas y símbolos especiales, como ?, !, , $, etc. Para su codificación binaria son necesarios al menos siete bits ($2^6=64;2^7 = 128$).
+En nuestra cultura se utilizan alrededor de cien símbolos para la comunicación escrita, o **caracteres**, contando dígitos decimales, letras mayúsculas y minúsculas y símbolos especiales, como ?, !, , \$, etc. Para su codificación binaria son necesarios al menos siete bits ($2^6=64;2^7 = 128$).
 
 En las tablas A.2 a A.5 reproducimos el **código ASCII**, que es el utilizado en los ejemplos de este libro, y en prácticamente todos los ordenadores actuales. Las treinta y dos primeras combinaciones (000 a 037 octal, tabla A.2) y la última fila (177) no codifican símbolos, sino acciones de control para los periféricos y la transmisión: LF (salto a la línea siguiente), CR (retorno a comienzo de línea), STX (comienzo de texto), EOT (fin de transmisión), etc. El código define un significado para la transmisión. Distintos periféricos pueden interpretar las codificaciones de diferentes maneras. Por ejemplo, una determinada impresora que disponga de tres tipos de letras puede "entender" al recibir la codificación octal 016 que a partir de ese momento tiene que escribir con el tipo "grande", al recibir 017 que debe escribir en "pequeña", y al recibir 022 que ha de seguir en "normal". SP ("space", octal 040) sí es un carácter ("invisible"): es el esapcio en blanco.
 
