@@ -555,6 +555,17 @@ Estas son mis soluciones a los ejercicios propuestos en el libro
 
 ### Ejercicio 1
 
+Voy a aprovechar este ejercicio para pensar sobre los conceptos de esta lección: sistemas, modelos... aplicados al ejemplo de este ejercicio: El libro de Gregorio
+
+Empezamos primero por "este libro". Se trata de un **Sistema conceptual**, creado por Gregorio. No es un sistema material, sino conceptual. Algo creado por la mente humana. Ahora bien, este sistema conceptual está materializado en un **sistema material** que es el libro físico, que le sirve de soporte. Como tal sistema, está formado por otros subsistemas: hojas, tapas... que a su vez están formados por letras y símbolos impresos en tinta.
+
+Este sistema conceptual es nuestro **sistema original**
+
+🚧 TODO 🚧
+* Pensar sobre la semiótica de este sistema original (sintáxis, semántica, pragmática)
+* La figura 0.23 es un modelo de este sistema original. Se trata también de un modelo conceptual
+* Como modelo, es también un sistema, con su sintáxis, semántica y pragmática
+
 🚧 TODO 🚧
 * Modelo estructural: Los componentes son los capítulos. El modelo establece las relaciones entre ellos
 * Pragmática: El modelo indica las diferentes formas de usar el libro, según lo que se quiera aprender
