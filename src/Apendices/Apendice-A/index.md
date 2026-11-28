@@ -52,9 +52,16 @@ En las tablas A.2 a A.5 reproducimos el **código ASCII**, que es el utilizado e
 ![alt text](Tabla-A_03-Codigo-ASCII-32-63.svg)
 
 
+
 Utilizando un octavo bit puede ampliarse el código para recoger letras con tilde, letras griegas y símbolos útiles para construir sencillas figuras en terminales e impresoras alfanuméricos. Pero, a diferencia del código ASCII de siete bits, para el que la norma de las tablas A.2 a A.5 es universal, en la ampliación a ocho bits coexisten diversos convenios.
 
 ### Códigos con paridad
+
+Se han ideado muchos códigos redundantes, que permiten detectar y, en su caso, corregir errores introducidos en la transmisión de información codificada en binario. Lo más sencillo y frecuentemente utilizado para las comunicaciones con terminales relativamente cercanos a la UCP (con probabilidad de errores pequeña) y para comprobar la corrección de informaciones almacenadas en la MP es llevar un *control de paridad*. Consiste en añadir a cada conjunto de bits un bit adicional elegido de tal forma que siempre resulte un número impar de "unos" ("paridad impar") o un número par ("paridad par"). Al recibir un mensaje, se suman los "unos" y se comprueba si el resultado es acorde con la paridad elegida[^3]; si no lo es, se ha alterado un bit en la transmisión (o tres, o cinco...), mientras que si lo es no podemos asegurar nada, puesto que puede haber habido dos alteraciones (o cuatro, o seis...).
+
+Este método sólo se usa cuando se considera que la probabilidad de dos errores en el mismo conjunto de bits comprobado es prácticamente nula.
+
+Cuando la probabilidad de "ráfaga" de errores es significativa se utilizan procedimientos de detección mejores que el del bit de paridad. El CRC (código de redundancia cíclica) es muy utilizado en las comunicaciones con terminales remotos y para el almacenamiento en discos y cintas; remitimos al lector interesado a la bibliografía (apartado A.9).
 
 🚧 TODO 🚧
 
@@ -64,3 +71,4 @@ Utilizando un octavo bit puede ampliarse el código para recoger letras con tild
 
 [^2]: Hay otras soluciones, pensadas para problemas de transmisión en los que los símbolos del alfabeto no se  presentan con una distribución de probabilidad univorme e interesa codificar los mensajes con el menor número posible de bits; en estos casos, conviene emplear menos bits para codificar los símbolos más probables: son *códigos con longitud variable*.
 
+[^3]: En realidad, no hace falta sumar: basta con la operación "OR exclusivo" (apartado B.2).
