@@ -65,6 +65,16 @@ Este método sólo se usa cuando se considera que la probabilidad de dos errores
 
 Cuando la probabilidad de "ráfaga" de errores es significativa se utilizan procedimientos de detección mejores que el del bit de paridad. El CRC (código de redundancia cíclica) es muy utilizado en las comunicaciones con terminales remotos y para el almacenamiento en discos y cintas; remitimos al lector interesado a la bibliografía (apartado A.9).
 
+### Codificación de información numérica
+
+La información de tipo numérico puede codificarse en binario siguiendo distintos métodos, pero los más usuales son dos: o bien codificar cada dígito decimal mediante un código BCD (de modo que un número de n dígitos decimales se codifique con 4n bits), o bien representar el número en el sistema de numeración de base 2. En cualquier caso, hay que añadir convenios para representar números negativos y números no enteros. Estos convenios se han explicado en la lección 4.
+
+## A.2 Sistemas de numeración posicionales
+
+### Bases de numeración
+
+
+
 🚧 TODO 🚧
 
 
