@@ -73,6 +73,24 @@ La información de tipo numérico puede codificarse en binario siguiendo distint
 
 ### Bases de numeración
 
+Es bien sabido que nuestro sistema de numeración decimal utiliza diez cifras o dígitos y un convenio que consiste en atribuir a cada dígito un valor que depende de su posición en el conjunto de dígitos que representa al número. Así, por ejemplo:
+
+$$3417 = 3 × 10^3 + 4 × 10^2 + 1 × 10^1 + 7 × 10^0;$$
+$$80.51 = 8 × 10^1 + 0 × 10^0 + 5 × 10^{-1} + 1 × 10^{-2}$$
+
+Decimos que este sistema utiliza base 10. La base, $k$, es el cardinal del conjunto de símbolos utilizados para la representación del número. Si $k > 10$, entonces los diez dígitos decimales no son suficientes; es convenio generalizado el utilizar las letras mayúsculas sucesivas del alfabeto, a partir de la A. Así, para $k = 16$ (sistema hexadecimal), el alfabeto es:
+
+$$\{0, 1, 2, 3, 4, 5, 6, 7, 8, 9, A, B, C, D, E, F\},$$
+
+y el número AF1C, por ejemplo, tendrá la siguiente representación decimal:
+
+$$10 × 10^3 + 15 × 10^2 + 1 × 10^1 + 12 × 10^0 = 44828$$
+
+En general, si $a_n a_{n-1} ... a_1 a_0 . a_{-1}...a_{-m}$ está escrito en base $k$, entonces su valor en base 10 puede calcularse así:
+
+$$a_n × k^n + a_{n-1} × k^{n-1} + ... + a_1 × k + a_0 + a_{-1} × k^{-1} + ... + a_{-m} x k^{-m}$$
+
+### Cambios de base
 
 
 🚧 TODO 🚧
