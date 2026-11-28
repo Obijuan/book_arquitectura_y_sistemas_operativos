@@ -49,8 +49,8 @@ En las tablas A.2 a A.5 reproducimos el **código ASCII**, que es el utilizado e
 
 ![alt text](Tabla-A_02-Codigo-ASCII-0-31.svg)
 
+![alt text](Tabla-A_03-Codigo-ASCII-32-63.svg)
 
-🚧 TODO 🚧 Tabla A.3. Código ASCII (32-63)
 
 Utilizando un octavo bit puede ampliarse el código para recoger letras con tilde, letras griegas y símbolos útiles para construir sencillas figuras en terminales e impresoras alfanuméricos. Pero, a diferencia del código ASCII de siete bits, para el que la norma de las tablas A.2 a A.5 es universal, en la ampliación a ocho bits coexisten diversos convenios.
 
