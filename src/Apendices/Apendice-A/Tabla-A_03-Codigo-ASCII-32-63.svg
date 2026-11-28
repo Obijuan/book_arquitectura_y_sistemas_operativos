@@ -23,15 +23,15 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
-     inkscape:zoom="0.47364621"
-     inkscape:cx="355.75076"
-     inkscape:cy="693.55563"
+     inkscape:zoom="1.8945848"
+     inkscape:cx="163.62424"
+     inkscape:cy="885.41825"
      inkscape:window-width="1866"
      inkscape:window-height="1011"
      inkscape:window-x="54"
      inkscape:window-y="32"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer3"
+     inkscape:current-layer="layer2"
      showguides="true"
      showgrid="false" /><defs
      id="defs1" /><g
@@ -78,7 +78,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-219.88693"
-         sodipodi:role="line">01000000</tspan></text><text
+         sodipodi:role="line">1000000</tspan></text><text
        xml:space="preserve"
        style="font-size:6.50365px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="26.519032"
@@ -201,7 +201,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-214.11557"
-         sodipodi:role="line">01000001</tspan></text><text
+         sodipodi:role="line">1000001</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -256,7 +256,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-207.4012"
-         sodipodi:role="line">01000010</tspan></text><text
+         sodipodi:role="line">1000010</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -311,7 +311,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-200.8311"
-         sodipodi:role="line">01000011</tspan></text><text
+         sodipodi:role="line">1000011</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -366,7 +366,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-193.95215"
-         sodipodi:role="line">01000100</tspan></text><text
+         sodipodi:role="line">1000100</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -421,7 +421,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-187.20683"
-         sodipodi:role="line">01000101</tspan></text><text
+         sodipodi:role="line">1000101</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -476,7 +476,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-180.03079"
-         sodipodi:role="line">01000110</tspan></text><text
+         sodipodi:role="line">1000110</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -531,7 +531,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-173.44685"
-         sodipodi:role="line">01000111</tspan></text><text
+         sodipodi:role="line">1000111</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -592,7 +592,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-166.59245"
-         sodipodi:role="line">01001000</tspan></text><text
+         sodipodi:role="line">1001000</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -647,7 +647,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-159.59378"
-         sodipodi:role="line">01001001</tspan></text><text
+         sodipodi:role="line">1001001</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -702,7 +702,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-152.45081"
-         sodipodi:role="line">01001010</tspan></text><text
+         sodipodi:role="line">1001010</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -757,7 +757,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-145.16353"
-         sodipodi:role="line">01001011</tspan></text><text
+         sodipodi:role="line">1001011</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -812,7 +812,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-137.6604"
-         sodipodi:role="line">01001100</tspan></text><text
+         sodipodi:role="line">1001100</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -867,7 +867,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-131.16731"
-         sodipodi:role="line">01001101</tspan></text><text
+         sodipodi:role="line">1001101</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -922,7 +922,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-123.80847"
-         sodipodi:role="line">01001110</tspan></text><text
+         sodipodi:role="line">1001110</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -977,7 +977,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-115.64614"
-         sodipodi:role="line">01001111</tspan></text><text
+         sodipodi:role="line">1001111</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -1032,7 +1032,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-108.30005"
-         sodipodi:role="line">01010000</tspan></text><text
+         sodipodi:role="line">1010000</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -1087,7 +1087,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-100.74989"
-         sodipodi:role="line">01010001</tspan></text><text
+         sodipodi:role="line">1010001</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -1142,7 +1142,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-92.995682"
-         sodipodi:role="line">01010010</tspan></text><text
+         sodipodi:role="line">1010010</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -1197,7 +1197,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-85.445526"
-         sodipodi:role="line">01010011</tspan></text><text
+         sodipodi:role="line">1010011</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -1252,7 +1252,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-78.099434"
-         sodipodi:role="line">01010100</tspan></text><text
+         sodipodi:role="line">1010100</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -1307,7 +1307,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-70.549278"
-         sodipodi:role="line">01010101</tspan></text><text
+         sodipodi:role="line">1010101</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -1362,7 +1362,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-62.591007"
-         sodipodi:role="line">01010110</tspan></text><text
+         sodipodi:role="line">1010110</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -1417,7 +1417,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-54.632736"
-         sodipodi:role="line">01010111</tspan></text><text
+         sodipodi:role="line">1010111</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -1472,7 +1472,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-46.470409"
-         sodipodi:role="line">01011000</tspan></text><text
+         sodipodi:role="line">1011000</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -1527,7 +1527,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-38.920258"
-         sodipodi:role="line">01011001</tspan></text><text
+         sodipodi:role="line">1011001</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -1582,7 +1582,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-30.757931"
-         sodipodi:role="line">01011010</tspan></text><text
+         sodipodi:role="line">1011010</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -1637,7 +1637,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-22.595604"
-         sodipodi:role="line">01011011</tspan></text><text
+         sodipodi:role="line">1011011</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -1692,7 +1692,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-14.433276"
-         sodipodi:role="line">01011100</tspan></text><text
+         sodipodi:role="line">1011100</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -1747,7 +1747,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="-6.2709484"
-         sodipodi:role="line">01011101</tspan></text><text
+         sodipodi:role="line">1011101</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -1802,7 +1802,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="1.0751464"
-         sodipodi:role="line">01011110</tspan></text><text
+         sodipodi:role="line">1011110</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
@@ -1857,7 +1857,7 @@
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-3.3442554"
          y="8.6252995"
-         sodipodi:role="line">01011111</tspan></text><text
+         sodipodi:role="line">1011111</tspan></text><text
        xml:space="preserve"
        style="font-size:6.04198px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        x="27.8216"
