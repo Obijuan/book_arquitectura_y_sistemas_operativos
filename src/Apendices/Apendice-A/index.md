@@ -253,7 +253,10 @@ $N + N1 = 2^n -1$ y $N + N2 = 2^n$, donde N1 y N2 son las representaciones en co
 
 * con complemento a 1:
 
- 
+ ![alt text](Math_05.svg)
+
+* con complemento a 2:
+
 
 🚧 TODO 🚧
 
