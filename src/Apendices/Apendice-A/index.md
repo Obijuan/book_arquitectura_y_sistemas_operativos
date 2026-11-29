@@ -92,6 +92,148 @@ $$a_n × k^n + a_{n-1} × k^{n-1} + ... + a_1 × k + a_0 + a_{-1} × k^{-1} + ..
 
 ### Cambios de base
 
+El problema general, considerando de momento sólo números enteros, consiste en que, dado un número expresado en base $k$:
+
+$$N_{(k)}=a_p a_{p-1}...a_1 a_0,$$
+
+se desea hallar su representación en base $h$:
+
+$$N_{(h)}=b_q b_{q_1}...b_1 b_0$$
+
+La forma más sencilla de resolverlo (porque estamos acostumbrados a operar con la base 10) es pasar por el intermedio de la base decimal. Así, de $N_{k}$ calcularemos $N_{(10)}$ mediante las potencias sucesivas. Para obtener luego $N_{(h)}$ a partir de $N_{10}$ tendremos en cuenta que
+
+$$N_{(10)}=b_0 + b_1 × h + b_2 × h^2 + ... + b_{q-1} × h^{q-1} + b_q × h^q = b_0 + N1_{10} × h$$
+
+con
+
+$$N1_{10}=b_1 + h × N2_{(10)};$$
+$$N2_{10}=b_2 + h × N3_{(10)}, etc.$$
+
+De aquí, $b_0 = N_{(10)}$ módulo $h_{10}$ (resto de la división $N_{(10)}/h$ )  
+$b_1 = N1_{10}$ módulo $h_{(10)}$, etc.
+
+Es decir, el procedimiento consiste en dividir sucesivamente el número y los cocientes que vayan resultando por la base a la que queremos pasar, y los dígitos de la representación en esta base serán los restos que vayan resultando.
+
+Por ejemplo, si se trata de representar en el sistema de numeración de base 12 (alfabeto: $\{0,1,2,3,4,5,6,7,8,9,A,B\}$) el número $4432_{5}$ escrito en el sistema de base 5 (alfabeto: $\{0,1,2,3,4\}$) operaremos así:
+
+$$N_{10}=4 × 10^3 + 4 × 10^2 + 3 × 10^1 + 2 × 10^0 = 617$$
+
+$$617 \text{ \% } 12 = 51 + 5/12; b_0=5;$$
+
+$$51 \text{ \% } 12 = 4 + 3/12; b_1=3;$$
+
+$$4 \text{ \% } 12 = 0 + 4/12; b_2=4;$$
+
+Luego $4432_{(5)} = 435_{(12)}$
+
+Otro ejemplo. Conversión de $4664_{(7)}$ a base 12:
+
+$$N_{10}=4 × 7^3 + 6 × 7^2 + 6 × 7^1 + 4 = 1712$$
+
+$$1712 \text{ \% } 12 = 142 + 8/12; b_0=8;$$
+
+$$142 \text{ \% } 12 = 11 + 10/12; b_1=10_{10}=A_{12};$$
+
+$$11 \text{ \% } 12 = 0 + 11/12; b_2=11_{(10)} = B_{12};$$
+
+Luego $4664_{7} = BA8_{12}$
+
+El paso intermedio por el sistema decimal no sería necesario si hiciésemos todas las divisiones en la base $k$ de partida, pero resultaría más incómodo, al no estar acostumbrados a operar en otra base que la decimal.
+
+El procedimiento para la parte fraccionaria es parecido, pero con multiplicaciones sucesivas en lugar de divisiones. En efecto, sea un número fraccionario $M$, entre 0 y 1, expresado en la base $k$:
+
+$$M_{(k)}=0.a_{-1} a_{-2}...$$
+
+del que queremos hallar su representación en base $h$:
+
+$$M_{(k)}=0.b_{-1} b_{-2}...$$
+
+Primero lo pasamos a base 10, y luego tenemos en cuenta que
+
+$$M_{10}=b_{-1} × h^{-1} + b_{-2} × h^{-2} + ...$$
+
+Para hallar $b_{-1}$ haremos:
+
+$$h_{(10)} × M_{(10)} = b_{-1} + M'_{(10)}$$
+
+Por tanto, $b_{-1}$ = (parte entera de $h_{(10)} × M_{(10)}$).
+
+Análogamente, $b_{-2}$ = (parte entera de $h_{(10)} × M_{(10)}$), y así sucesivamente.
+
+Si queremos, por ejemplo, escribir en base 12 el número $M = 0.01_{(5)}$ operaremos de este modo:
+
+$$M_{(10)} = 1 × 5^{-2} = 1/25 = 0.04$$
+
+$$12 × 0.04 = 0.48 = 0 + 0.48; b_{-1}=0$$
+
+$$12 × 0.48 = 5.76 = 5 + 0.76; b_{-2}=5$$
+
+$$12 × 0.76 = 9.12 = 9 + 0.12; b_{-3}=9$$
+
+$$12 × 0.12 = 1.44 = 1 + 0.44; b_{-4}=1$$
+
+$$12 × 0.44 = 5.28 = 5 + 0.28; b_{-5}=5$$
+
+$$12 × 0.28 = 3.36 = 3 + 0.36; b_{-6}=3$$
+
+$$12 × 0.36 = 4.32 = 4 + 0.32; b_{-7}=4$$
+
+Resultando así: $0.01_{(5)} = 0.0591534..._{(12).}$
+
+### Bases octal y hexadecimal
+
+La conversión de una base a otra resulta muy fácil si una de ellas es potencia de la otra, pues en ese caso basta con reagrupar los dígitos.
+
+Sea por ejemplo un número expresado en binario,
+
+$$N_{(2)}=a_p a_{p-1} a_{p-2}...a_1 a_0$$
+
+del que queremos hallar su representación en base 8, o **representación octal** $(2^3=8)$:
+
+$$N_{(8)}=b_q b_{q-1} b_{q-2} ... b_1 b_0$$
+
+Si hacemos la siguiente agrupación:
+
+$$N_{10} = a_0 × 2^0 + a_1 × 2^1 + a_2 × 2^2 + a_3 × 2^3 + a_4 × 2^4 + ... =$$
+
+$$=(a_0 + 2 × a_1 + 4 × a_2 ) + (a_3 + 2 × a_4 + 4 × a_5)×2^3 + (a_6 + 2 × a_7 + 4 × a_8) × 2^6 + ...$$
+
+y llamamos
+
+$$b_0 = (a_0 + 2 × a_1 + 4 × a_2)_{(10)} = (a_2 a_1 a_0)_{(2)}$$
+
+$$b_1 = (a_3 + 2 × a_4 + 4 × a_5)_{(10)} = (a_5 a_4 a_3)_{(2)}$$
+
+$$b_2 = (a_6 + 2 × a_7 + 4 × a_8)_{(10)} = (a_8 a_7 a_6)_{(2)}$$
+
+etc., podemos escribir:
+
+$$N_{(10)} = b_0 + b_1 × 2^3 + b_2 × 2^6 + ... = b_0 × 8^0 + b1 × 8^1 + b_2 × 8^2 + ...$$
+
+Vemos así que los dígitos de la representación octal de un número binario pueden obtenerse directamente, agrupando los bits de tres en tres, y lo mismo ocurre con los números fraccionarios. He aquí un par de ejemplos:
+
+![alt text](Math_01.svg)
+
+Por esta razón, la base octal se puede utilizar como una manera compacta de escribir números binarios, o cualquiera otra información codificada en binario.
+
+Como la unidad de información por encima del bit es el byte, generalmente es más cómodo utilizar la base 16, o **hexadecimal**. Un desarrollo similar al anterior nos conduciría a desarrollo similar al anterior nos conduciría a que la equivalencia se obtiene agrupando los bits de cuatro en cuatro. Así, los dos números anteriores se escribirían del siguiente modo en hexadecimal:
+
+![alt text](Math_02.svg)
+
+La representación hexadecimal es más compacta que la octal; tiene el inconveniente de necesitar, además de los diez dígitos decimales, seis "dígitos" más, A, B, C, D, E, F, cuyos valores decimales respectivos son 10, 11, 12, 13, 14 y 15. Con un poco de práctica, sin embargo, no es difícil interpretar expresiones como "efemil acientos beta y ce" (FABC). Más laborioso, absolutamente inútil y sólo interesante para adictos a pasatiempos extravagantes, sería aprender a operar aritméticamente con esta base.
+
+Para eludir el uso de subíndices, se pueden seguir distintas notaciones. Así, en algunos textos se indica que un número está escrito en hexadecimal poniéndolo entre comillas y con una X delante; en otros se indica lo mismo poniendo una H tras el número. En este libro hemos adoptado una notación que está incluida en las normas IEEE 694 y 754: para indicar que un número está expresado en binario, decimal, octal o hexadecimal, se le antepone un prefijo: "B", "D", "Q", "H", respectivamente, seguido de un apóstrofo. He aquí dos ejemplos de interpretación decimal de un número binario pasando por la representación hexadecimal:
+
+![alt text](Math_03.svg)
+
+
+## A.3 Algoritmos para operaciones aritméticas
+
+En los apartados siguientes estudiaremos las operaciones aritméticas de una manera *general*. Quiere esto decir que veremos algoritmos para esas operaciones, sin preocuparnos de si esos algoritmos se implementan en hardware, en software o en firmware. Las implementaciones en hardware son propias del nivel de circuito lógico. Las implementaciones en software (o en firmware) son muy dependientes de los formatos y de los recursos de cada máquina (o micromáquina).
+
+Estudiaremos en primer lugar con algún detalle cómo pueden realizarse las operaciones aritméticas básicas cuando la información numérica (operandos y resultado) está representada en punto fijo, y luego, de forma más sucinta, cuando lo está en punto flotante y en BCD. Para ilustrar los algoritmos seguiremos ejemplos muy sencillos, en el sentido de que se refieren a un margen muy reducido (utilizan pocos bits, entre cuatro y seis) de valores representables.
+
+## A.4 Aritmética binaria con punto fijo
 
 🚧 TODO 🚧
 
