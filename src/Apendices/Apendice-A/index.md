@@ -235,6 +235,26 @@ Estudiaremos en primer lugar con algún detalle cómo pueden realizarse las oper
 
 ## A.4 Aritmética binaria con punto fijo
 
+En los ejemplos ponemos a la izquierda la operación en decimal, y a la derecha la operación con la representación binaria, siendo el primer bit el de signo.
+
+### Suma de números positivos
+
+La suma binaria se lleva a cabo igual que la decimal: primero se suman los bits de peso cero, luego los de peso 1 más el eventual acarreo (que se habrá producido en el caso de 1+1=10), etc. Por ejemplo:
+
+![alt text](Math_04.svg)
+
+### Suma y resta con complemento a 2
+
+La representación de los números negativos por su complemento conduce a algoritmos más fáciles para la suma y la resta que en el caso de signo y módulo (y, consecuentemente, a circuitos más sencillos en la UAL).
+
+Si N es un número positivo representado en binario con $n$ bits (siendo el primero por la izuiqerda el de signo), tal como se han definido los complementos a 1 y a 2 (apartado 4.2), es fácil ver que
+
+$N + N1 = 2^n -1$ y $N + N2 = 2^n$, donde N1 y N2 son las representaciones en complemento a 1 y a 2, respectivamente, de -N. Por ejemplo:
+
+* con complemento a 1:
+
+ 
+
 🚧 TODO 🚧
 
 
