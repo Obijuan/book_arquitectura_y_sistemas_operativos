@@ -559,19 +559,18 @@ Voy a aprovechar este ejercicio para pensar sobre los conceptos de esta lección
 
 Empezamos primero por "este libro". Se trata de un **Sistema conceptual**, creado por Gregorio. No es un sistema material, sino conceptual. Algo creado por la mente humana. Ahora bien, este sistema conceptual está materializado en un **sistema material** que es el libro físico, que le sirve de soporte. Como tal sistema, está formado por otros subsistemas: hojas, tapas... que a su vez están formados por letras y símbolos impresos en tinta.
 
-Este sistema conceptual es nuestro **sistema original**
+Este sistema conceptual es nuestro **sistema original**. En cuanto a sintáxis, el libro utiliza como lenguaje el español, enriquecido con esquemas gráficos (figuras) y tablas. La semántica es la del lenguaje español. En cuanto a la prágmática, la finalidad del libro es comprender los ordenadores
 
-🚧 TODO 🚧
-* Pensar sobre la semiótica de este sistema original (sintáxis, semántica, pragmática)
-* La figura 0.23 es un modelo de este sistema original. Se trata también de un modelo conceptual
-* Como modelo, es también un sistema, con su sintáxis, semántica y pragmática
+La figura 0.23 representa un **modelo** del libro, en forma de esquema gráfico. Su finalidad (pragmática) es indicar **cómo usarlo**, es decir, en qué orden leerlo según los intereses del lector. Se podría considerar como un manual de uso del libro
 
-🚧 TODO 🚧
-* Modelo estructural: Los componentes son los capítulos. El modelo establece las relaciones entre ellos
-* Pragmática: El modelo indica las diferentes formas de usar el libro, según lo que se quiera aprender
-* Es un "manual" de cómo leer el libro según los intereses del lector, y de sus conocimientos previos
-* Flechas trazo continuo: Dependencias fuertes (la lección "destino" es MUY dependiente de la que lo precede)
-* Flechas trazo punteado: Dependencias débiles: la lección se puede estudiar sin leer la precedente, aunque se debe recurrir a ella para conceptos puntuales
+En cuanto a semántica, se trata de un **modelo estructural**. Indica las lecciones que hay y cómo se relacionan entre ellas, definiendo diferentes "trayectorias" para su lectura
+
+En cuanto a la sintáxis, este modelo utiliza elementos gráficos:
+* Rectángulos pequeños para representar las lecciones de manera individual. Estos rectángulos tiene en su interior el número de lección (dedse la 1 hasta la 24)
+* Flechas continuas: Indican una relación de dependencia entre las lecciones que conectan. El rectángulo origen, del que parte la flecha, es la lección anterior que hay que leer antes que la indicada por el rectángulo destino
+* Flechas discontinuas: Indican un relación de dependencia débil. Es conveniente leer algunos conceptos previos definidos en la lección origen antes de abordar la destino
+
+En este modelo, además, se utilizan elipses para agrupar conjuntos de lecciones según una temática común (simplez, algoritmez...). Y se utilizan rectángulos grandes para agrupar las lecciones en niveles
 
 [^1]: Obsérvese que este enunciado no es una definición de ordenador, sino la declaración de unas propiedades del mismo. Dicho de otro modo, en él se utiliza el verbo "ser" en el sentido de la *predicación*, no en el de la *identidad*. (J. Ferrater h H. Leblanc: *Lógica matemática*. Fondo de Cultura Económica, México, 1962).
 
