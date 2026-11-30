@@ -572,6 +572,13 @@ En cuanto a la sintáxis, este modelo utiliza elementos gráficos:
 
 En este modelo, además, se utilizan elipses para agrupar conjuntos de lecciones según una temática común (simplez, algoritmez...). Y se utilizan rectángulos grandes para agrupar las lecciones en niveles
 
+### Ejercicio 2
+
+🚧 TODO 🚧
+
+
+
+
 [^1]: Obsérvese que este enunciado no es una definición de ordenador, sino la declaración de unas propiedades del mismo. Dicho de otro modo, en él se utiliza el verbo "ser" en el sentido de la *predicación*, no en el de la *identidad*. (J. Ferrater h H. Leblanc: *Lógica matemática*. Fondo de Cultura Económica, México, 1962).
 
 [^2]: Diccionario de la Real Academia Española, vigesimoprimera edición (1992), que citaremos con frecuencia
