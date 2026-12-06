@@ -538,7 +538,7 @@ Todas las lecciones terminan con un apartado que tiene este título. "Ejercicio"
 
 2. En el apartado 0.3 se sugería que el "programa principal" de la figura 0.8(c) podría modificarse automáticamente para que el sistema mejorase su comportamiento, y, de este modo, "aprender". Trate el lector de extraer sus propias conclusiones, teniendo en cuenta conocimientos básicos de la psicología: refuerzo (premio y castigo), representación del conocimiento, etc., y de extrapolar (por ejemplo, ¿cuándo podría decirse que el sistema "comprende"?).
 
-3. Mi perro tiene un carácter de ordinario apacible. Normalmente está tranquilo, y en cualquier caso puede devolvérsele a ese estado ofreciéndole un hueso. Si huele a un desconocido, ladra y se pone nervioso. Si se intenta quitarle un hueso gruñe y se irrita. Si yo le regaño se queda tranquilo, pero si es un desconocido se pone nervioso e irritado. Cuando está nervioso e irritado, muerde. He llegado a la conclusión de que se puede prever su comportamiento con un modelo procesal que tiene en cuenta cinco esntradas, cuatro estados y tres salidas. ¿Qué modelo es ése?
+3. Mi perro tiene un carácter de ordinario apacible. Normalmente está tranquilo, y en cualquier caso puede devolvérsele a ese estado ofreciéndole un hueso. Si huele a un desconocido, ladra y se pone nervioso. Si se intenta quitarle un hueso gruñe y se irrita. Si yo le regaño se queda tranquilo, pero si es un desconocido se pone nervioso e irritado. Cuando está nervioso e irritado, muerde. He llegado a la conclusión de que se puede prever su comportamiento con un modelo procesal que tiene en cuenta cinco entradas, cuatro estados y tres salidas. ¿Qué modelo es ése?
 
 4. Un *detector de paridad* es un sistema digital con una entrada y una salida, ambas binarias. El valor de la salida debe ser "0" si el número total de "1" que se han introducido a la entrada, desde que comenzó a funcionar, es par (o ninguno), y "1" si es impar. Obtenga un modelo procesal de este sistema expresado en las mismas formas que el de la figura 0.16.
 
@@ -557,20 +557,20 @@ Estas son mis soluciones a los ejercicios propuestos en el libro
 
 Voy a aprovechar este ejercicio para pensar sobre los conceptos de esta lección: sistemas, modelos... aplicados al ejemplo de este ejercicio: El libro de Gregorio
 
-Empezamos primero por "este libro". Se trata de un **Sistema conceptual**, creado por Gregorio. No es un sistema material, sino conceptual. Algo creado por la mente humana. Ahora bien, este sistema conceptual está materializado en un **sistema material** que es el libro físico, que le sirve de soporte. Como tal sistema, está formado por otros subsistemas: hojas, tapas... que a su vez están formados por letras y símbolos impresos en tinta.
+Empezamos primero por "este libro". Se trata de un **Sistema conceptual**, creado por Gregorio. No es un sistema material, sino conceptual. Algo creado por la mente humana. Ahora bien, este sistema conceptual está materializado en un **sistema material** que es el libro físico, que le sirve de soporte. Como tal sistema, está formado por otros subsistemas: hojas, tapas... que a su vez están formados por letras y símbolos impresos en tinta. Este sistema físico no es objeto de nuestro estudio en este ejercicio
 
-Este sistema conceptual es nuestro **sistema original**. En cuanto a sintáxis, el libro utiliza como lenguaje el español, enriquecido con esquemas gráficos (figuras) y tablas. La semántica es la del lenguaje español. En cuanto a la prágmática, la finalidad del libro es comprender los ordenadores
+El libro, como sistema conceptual, es nuestro **sistema original**. En cuanto a sintáxis, el libro utiliza como lenguaje el español, enriquecido con esquemas gráficos (figuras y tablas). La semántica es la del lenguaje español. En cuanto a la prágmática, la finalidad del libro es comprender los ordenadores
 
 La figura 0.23 representa un **modelo** del libro, en forma de esquema gráfico. Su finalidad (pragmática) es indicar **cómo usarlo**, es decir, en qué orden leerlo según los intereses del lector. Se podría considerar como un manual de uso del libro
 
 En cuanto a semántica, se trata de un **modelo estructural**. Indica las lecciones que hay y cómo se relacionan entre ellas, definiendo diferentes "trayectorias" para su lectura
 
 En cuanto a la sintáxis, este modelo utiliza elementos gráficos:
-* Rectángulos pequeños para representar las lecciones de manera individual. Estos rectángulos tiene en su interior el número de lección (dedse la 1 hasta la 24)
+* Rectángulos pequeños para representar las lecciones de manera individual. Estos rectángulos tiene en su interior el número de lección (desde la 1 hasta la 24)
 * Flechas continuas: Indican una relación de dependencia entre las lecciones que conectan. El rectángulo origen, del que parte la flecha, es la lección anterior que hay que leer antes que la indicada por el rectángulo destino
 * Flechas discontinuas: Indican un relación de dependencia débil. Es conveniente leer algunos conceptos previos definidos en la lección origen antes de abordar la destino
 
-En este modelo, además, se utilizan elipses para agrupar conjuntos de lecciones según una temática común (simplez, algoritmez...). Y se utilizan rectángulos grandes para agrupar las lecciones en niveles
+En este modelo, además, se utilizan elipses para agrupar conjuntos de lecciones según una temática común (simplez, algoritmez, regístrez, monoalgorítmez y multialgorítmez). Y se utilizan rectángulos grandes para agrupar las lecciones en niveles (Micromáquina, Máquina convencional y Máquina operativa/simbólica)
 
 ### Ejercicio 2
 
