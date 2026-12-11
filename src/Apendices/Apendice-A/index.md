@@ -257,6 +257,50 @@ $N + N1 = 2^n -1$ y $N + N2 = 2^n$, donde N1 y N2 son las representaciones en co
 
 * con complemento a 2:
 
+![](Math_06.svg)
+
+Estudiamos primero la resta con complemento a 2. Sean N y M dos números positivos. La diferencia $D = N - M$ se puede escribir así:
+
+$$D = N - M = N - (2^n-M2) = N + M2 -2^n$$
+
+Caben ahora dos posibilidades: o bien  $N+M2 ≥ 2^n$, en cuyo caso el resultado es positivo y restar $2^n$ de $N+M2$ equivale a quitar el bit de peso $n$, o bien $N+M2<2^n$, lo que sucede cuando $D<0$; la representación de D en complemento a 2 será $D2=2^n-(-D)=N+M2$.
+
+Por otra parte, la operación $L = -N -M$ (siendo N y M, como antes, positivos) será equivalente a:
+
+$$L=-N-M = -(2^n - N2)-(2^n-M2) = N2 + M2 - 2^{n+1}$$
+
+El resultado será siempre negativo (a menos, como veremos luego, que haya desbordamiento), es decir, $N2 + M2 < 2^{n+1}$; su representación en complemento a 2 será:
+
+$$L2=2^n - (-L) = n2 + m2 - 2^n$$
+
+Por consiguiente, para restar dos números basta sumar al minuendo el complemento a 2 del sustraendo e ignorar el posible acarreo de los bits de signo. Ejemplos:
+
+* 25 - 7:
+
+![](Math_07.svg)
+
+* 14 - 30:
+
+![](Math_08.svg)
+
+* -10 - 18:
+
+![](Math_09.svg)
+
+### Detección de desbordamiento
+
+En todos los ejemplos anteriorees hemos supuesto que tanto los operandos como el resultado estaban dentro del margen de números representables, que en el formato de los ejemplos es $-32 ≤ N ≤ 31$ (con complemento a 2). Si no es así, las representaciones son erróneas.
+
+Por ejemplo:
+
+* 15 + 20:
+
+![](Math_10.svg)
+
+* -13 - 27
+
+![](Math_11.svg)
+
 
 🚧 TODO 🚧
 
