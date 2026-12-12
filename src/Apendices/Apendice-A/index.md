@@ -301,6 +301,80 @@ Por ejemplo:
 
 ![](Math_11.svg)
 
+Se observará que este fenómeno, conocido como **desbordamiento**, sólo se produce cuando los dos operandos son del mismo signo (se supone, por supuesto, que éstos están dentro del margen representable). Y su detección es muy fácil: cuando lo hay, el resultado es de signo distinto al de los operandos. Una condición equivalente (y más fácil de comprobar en los circuitos, aunque su enunciado sea más largo) es que el acarreo de la suma de los bits de pesos inmediatamente inferior al de signo es diferente al acarreo de los bits de signo (el que se descarta).
+
+La UAL suele disponer de circuitos que detectan la presencia de desbordamiento y lo indican poniendo una señal o indicador (biestable V del registro de estado de la UCP, apartado 4.4), con lo que el programador, gracias a la existencia de instrucciones de bifurcación condicionadas al valor de ese indicador, puede decidir la acción a tomar. También es frecuente que la aparición de un desbordamiento sea una causa de interrupción interna (apartado 4.6).
+
+Resumiendo y generalizando todo lo anterior, llegamos al algoritmo que se expresa en forma de seudocódigo en el programa A.1
+
+![Programa-A.1. Algoritmo de suma y resta con complemento a 2](Programa-A_1_suma_resta_comp2.svg)
+
+
+### Suma y resta con complemento a 1
+
+Si el lector se entretiene en hacer un análisis similar al anterior descubrirá que en el caso de utilizar complemento a 1 se hace necesario un paso más: el posible acarreo de los bits de signo no se debe ignorar, sino sumar a los bits de peso 0 para que el resultado sea correcto. He aquí algunos ejemplos:
+
+* 25 - 7:
+
+![](Math_12.svg)
+
+* 14 - 30:
+
+![](Math_13.svg)
+
+* -10 - 18:
+
+![](Math_14.svg)
+
+* -13 - 27:
+
+![](Math_15.svg)
+
+El lector puede comprobar que todos los resultados son correctos salvo el último (resultado correcto D'-40; resultado obtenido D'+23), en el que se produce desbordamiento.
+
+Las condiciones para el desbordamiento son las mismas que antes, y el algoritmo general es el expresado en el programa A.2
+
+![Programa A.2. Algoritmo de suma y resta con complemento a 1.](Programa-A_2_suma_resta_comp1.svg) 
+
+Se puede observar que, efectivamente, hay un paso más que en el algoritmo de complemento a 2. Invitamos al lector a construir el algoritmo de suma y resta para el caso de que los números se representen en signo y magnitud; el resultado es un algoritmo algo más largo que los dos anteriores.
+
+### Multiplicación
+
+Si bien es posible diseñar circuitos que realicen directamente, y en paralelo, la multiplicación y la división (del mismo modo que otros hacen la suma), por razones de economía los operadores de multiplicación y división suelen actuar a base de pasos elementales de sumas o restas, con algoritmos similares a los que utilizamos manualmente.
+
+Consideremos primero el caso de la multiplicación de números positivos. Por ejemplo, la operación 6 x 5 = 30, suponiendo que los operandos se representan en binario con cuatro bits, la realizaríamos así con "papel y lápiz":
+
+```
+   0110
+  x0101
+  -----
+   0110
+  0000
+ 0110
+0000
+-------
+0011110
+```
+
+Como los operandos de suma no permiten sumar más que dos operandos, habrá que proceder paso a paso, acumulando resultados parciales. El procedimiento puede consistir en ir explorando sucesivamente los bits del multiplicador, de derecha a izquierda, y si el bit de peso $i$ vale 1, entonces sumar (multiplicando x $2^i$) al resultado parcial anterior. Obsérvese que para multiplicar un número binario por $2^i$ basta desplazarlo $i$ posiciones hacia la izquierda. Esto es equivalente a que cada vez que se obtenga un resultado parcial se desplace este resultado a la derecha y se le sume el multiplicando si el siguiente bit del multiplicador es 1. Veamos cómo se ejecutaría con este procedimiento el ejemplo anterior. En cada paso indicamos, subrayándolo, el bit del multiplicador que está siendo analizado:
+
+![](Tabla-01.svg)
+
+Si cada operando está representado con los $n$ bits el resultado se obtiene con $2n$ bits.
+
+También puede procederse al revés: mirar los bits del multiplicador de izquierda a derecha, y desplazar los resultados parciales a la izquierda.
+
+Para los números negativos, una primera solución consiste en pasarlos a positivos, realizar el producto, y, en caso necesario, pasar el resultado a negativo. Pero también se puede modificar el algoritmo anterior de "suma-desplazamiento" para que funcione con números negativos. Vamos a considerar únicamente el caso de que el convenio para la representación sea el de complemento a 2.
+
+Si el multiplicador es negativo podemos seguir el mismo algoritmo, considerando al bit de signo igual que a los demás, pero el resultado final debe corregirse restándole el multiplicando (es decir, sumándole su complemento) de los bits más significativos. Por ejemplo, para el producto $6 × (-5) = -30$ (en binario y con complemento a 2, $0110 × 1011 = 11100010$) las operaciones son:
+
+![](Tabla-02.svg)
+
+La justificación de esa corrección es la siguiente: Llamemos M al multiplicando y -N al multiplicador. Sabemos que si N2 es la representación en complemento a 2, con $n$ bits, de -N entonces $N + N2 = 2^n$. La aplicación del algoritmo nos da $M × N2 = M×(2^n-N) = -M×N + 2^n × M$. Por consiguiente, hay que restar $M×2^n$ (M desplazado $n$ bits a la izquierda) para obtener $-M × N$.
+
+Si el multiplicando es negativo, el bit de signo tiene que ir propagándose hacia la derecha en los sucesivos desplazamientos, pero el "1" del bit de signo debe seguir siempre puesto[^4]. Por ejemplo, para la operación $(-6)×5=-30$ (1010×0101 = 11100010) las operaciones son las siguientes:
+
+![](Tabla-03.svg)
 
 🚧 TODO 🚧
 
@@ -311,3 +385,5 @@ Por ejemplo:
 [^2]: Hay otras soluciones, pensadas para problemas de transmisión en los que los símbolos del alfabeto no se  presentan con una distribución de probabilidad univorme e interesa codificar los mensajes con el menor número posible de bits; en estos casos, conviene emplear menos bits para codificar los símbolos más probables: son *códigos con longitud variable*.
 
 [^3]: En realidad, no hace falta sumar: basta con la operación "OR exclusivo" (apartado B.2).
+
+[^4]: De aquí el interés de la instrucción SHRA (desplazamiento aritmético a la derecha, figura 4.7).
