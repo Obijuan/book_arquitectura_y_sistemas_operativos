@@ -376,6 +376,39 @@ Si el multiplicando es negativo, el bit de signo tiene que ir propagándose haci
 
 ![](Tabla-03.svg)
 
+La justificación es que así como para extender la longitud de un número positivo basta con escribir ceros a la izquierda, para extender la de un número negativo representado en complemento a 2 hay que escribir unos a la izquierda. Por ejemplo, si -6 con cuatro bits se representa por 1010, con cinco bits se representa por 11010. La multiplicación del ejemplo anterior con "papel y lápiz" se haría así:
+
+```
+    1010
+   x0101
+   -----
+ 1111010
+   0000
+ 11010
+ 0000
+ -------
+11100010
+```
+
+El programa A.3 (página siguiente) presenta el algoritmo general de multiplicación con convenio de complemento a 2.
+
+![Programa A.3. Multiplicación con complemento a 2](Programa-A_3_multiplicacion_comp2.svg)
+
+### Algoritmo de Booth
+
+El algoritmo anterior tiene el inconveniente de que a cada paso por el bucle hay que actuar de distinta forma según que el multiplicando sea positivo o negativo. Cabe pensar que, puesto que el bit de signo de los números positivos es "0", podría hacerse el desplazamiento propagando siempre el bit de signo. Compruébese que no es así desarrollando el ejemplo "7x5" con cuatro bits.
+
+El algoritmo de Booth trata de igual modo a los números positivos y a los negativos, y, además, permite acelerar la ejecución en el caso de que haya grupos de "unos" seguidos. Su principio puede ilustrarse con un ejemplo:
+
+Supongamos que el multiplicador es $N=011110$. En lugar de hacer cuatro sumas, podemos llegar al mismo resultado con una suma y una resta. En efecto, 011110 = 100000 - 000010, y en este caso, $M × N = M × 2^5 - M × 2^2$. Se ve así que el procedimiento puede consistir en ir explorando el multiplicador de derecha a izquierda, y cuando hay un cambio de 0 a 1 restar, y cuando el cambio sea de 1 a 0 sumar. Puede comprobarse que funciona igualmente en caso de que el multiplicando y/o el multiplicador sean negativos, y el algoritmo, en definitiva, es el del programa A.4
+
+![](Programa-A_4_Algoritmo_Booth.svg)  
+
+Como es fácil comprobar, el tiempo de ejecución de este algoritmo depende de cómo estén distribuidos los bits del multiplicador: si hay muchos grupos de "unos" seguidos entonces se ahorra mucho tiempo con relación al primero, pero en el caso peor ("ceros y "unos" alternándose) es más lento. Hay otros algoritmos que aceleran aún más la multiplicación.
+
+### División
+
+
 🚧 TODO 🚧
 
 
