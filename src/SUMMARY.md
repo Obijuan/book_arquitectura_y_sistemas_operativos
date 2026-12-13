@@ -14,4 +14,4 @@
 
 [APENDICES](Apendices/portada/index.md)
 [Apéndice A: Codificación, sistemas de numeración y aritmética binaria](Apendices/Apendice-A/index.md)
-
+[Apéndice B: El nivel de circuito lógico](Apendices/Apendice-B/index.md)  
