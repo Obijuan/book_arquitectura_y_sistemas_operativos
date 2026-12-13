@@ -437,6 +437,70 @@ De esta forma de proceder puede deducirse el algoritmo del programa A.5, en el q
 
 ## A.5 Aritmética binaria con punto flotante
 
+Las operaciones aritméticas con operandos representados en punto flotante son conceptualmente sencillas, si bien su realización conduce a circuitos o a algoritmos relativamente complicados. Veamos, a grandes rasgos, las fases a realizar para la ejecución de las cuatro operaciones básicas:
+
+### Sumas y restas
+
+1. Si los exponentes son diferentes, entonces modificar la representación cuyo excponente es menor desplazando su mantisa a la derecha en un número de bits igual a la diferencia de exponentes (esto si la base es 2; si fuera 16 el número de desplazamientos de multiplicaría por 4).
+2. Sumar o restar las mantisas. En principio, ésta es la mantisa del resultado, siendo el exponente el mayor de los exponentes originales.
+3. Si en la operación anterior hubo desbordamiento en la suma de mantisas, desplazar a la derecha el resultado, incrementando el exponente (aquí puede producirse desbordamiento, si el exponente era el máximo representable).
+4. Si como consecuencia de la fase 2 la mantisa no está normalizada (es decir, el primer dígito de la mantisa escrita en base $b$ es cero, o igual al bit de signo en el caso de representación en complemento), normalizar mediante desplazamientos a la izquierda y decrementos del exponente. Si $b$ no es potencia de 2 esta operación es más complicada.
+
+### Multiplicación y división
+
+1. En caso de multiplicación, sumar los exponentes (si la representación es en exceso, a la suma hay que restarle el exceso, $2^{e-1}$). En caso de división, restar los exponentes (sumando $2^{e-1}$ si la representación es en exceso). Si la normalización es fraccionaria, en esta fase puede detectarse el desbordamiento.
+2. Mutiplicar o dividir las mantisas.
+3. Normalizar el resultado.
+
+## A.6 Aritmética decimal con BCD
+
+Sólo comentaremos la adición y la sustracción. En cuanto a la multiplicación y división, baste decir que existen algoritmos basados, como los binarios, en sumas y restas y desplazamientos, con muchas variantes para acelerar la ejecución.
+
+### Suma
+
+El operador básico para trabajar con números representados en BCD es el sumador decimal, que, a partir de dos codificaciones en BCD, produce el resultado y un posible acarreo para la siguiente suma. Su diseño (entendiendo "diseño" en un sentido amplio: puede diseñarse un circuito sumador en BCD, o un algoritmo que realice la suma utilizando un sumador binario) depende del código elegido. Así, con BCD natural se suman directamente en binario las dos codificaciones, pero si el resultado es mayor que 1001 entonces hay que corregirlo sumándole 0110. Veamos algunos ejemplos:
+
+* *Ejemplo 1*:
+
+![](Math_16.svg)
+
+* *Ejemplo 2*:
+
+![](Math_17.svg)
+
+* *Ejemplo 3*:
+
+![](Math_18.svg)
+
+a) 5+6:
+
+![](Math_19.svg)
+
+(Primer dígito: 0001; acarreo: 1)
+
+b) 1+8+acarreo:
+
+![](Math_20.svg)
+
+(Segundo dígito: 0000; acarreo: 1)
+Resultado: 100000001
+Equivalentemente, puede hacerse primero la suma binaria completa y luego un **ajuste decimal** de cuatro en cuatro bits:
+
+![](Math_21.svg)
+
+* *Ejemplo 4*:
+
+![](Math_22.svg)
+
+Es frecuente que la UAL no tenga cableadas las funciones aritméticas en BCD, pero sí la función que permite hacer el ajuste decimal (instrucción "ADJ") de Algorítmez, tabla 6.3 y apartado 13.3), y la suma en BCD se hace con la instrucción de suma en punto fijo seguida de la instrucción de ajuste. Ello implica la existencia de indicadores de acarreo cada cuatro bits. Normalmente sólo hay uno, "H", para el acarreo de los cuatro bits menos significativos. La suma se hace entonces de ocho en ocho bits con una instrucción ADDC.B (sumar bytes con el acarreo anterior), que pone los indicadores "H" y "C", seguida de la instrucción ADJ que actúa de la siguiente manera:
+
+1. Si H=1 entonces la suma de los cuatro bits menos significativos es mayor que D'15; la corrige sumándole 0110.
+2. Si la suma de los cuatro bits menos significativos está comprendida entre D'10 y D'15 la corrige también sumándole 0110; pero además debería haber habido un acarreo (que el sumador binario no ha detectado), por lo que pone H=1 y suma 1 al resultado de la suma de los cuatro bits más significativos.
+3. Si C=1 (acarreo en la suma de los ocho bits) corrige la suma de los cuatro bits más significativos, sumándole 0110.
+4. Si la suma de esos cuatro bits más significativos está comprendida entre D'10 y D'15 la corrige igualmente, sumándole 0110 y pone C=1.
+
+De este modo
+
 🚧 TODO 🚧: 
 
 
