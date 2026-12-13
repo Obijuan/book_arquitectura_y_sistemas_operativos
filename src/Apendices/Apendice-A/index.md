@@ -534,6 +534,37 @@ d) corrección del primer dígito:
 Resultado final: 000001110001
 
 
+* *Ejemplo 2*:
+
+![](Math_28.svg)
+
+a)
+
+![](Math_29.svg)
+
+Primer dígito (provisional): 1000; acarreo: 0
+
+b) 
+
+![](Math_30.svg)
+
+Segundo dígito: 0010; acarreo: 0
+
+c) Suma de bits de signo:
+
+![](Math_31.svg)
+
+Signo: 1001; acarreo: 0
+Resultado final: 100100101000
+
+Con complemento a 10 se opera de la misma manera, pero ignorando el posible acarreo de los bits de signo (como en el caso de complemento a 2 con números binarios).
+
+Las operaciones de corrección varían según el código BCD que se utilice. En estos ejemplos hemos seguido el BCD natural, en el que la suma binaria de los códigos se corrige sumando 0110 al resultado si éste es mayor que 1001. Igual se procede con el de Aiken, sólo que la corrección de sumar 0110 se hace siempre que el resultado es mayor que 0100. Con el código "exceso de 3" la corrección depende del acarreo de la suma de los cuatro bits: si lo hay, se debe sumar 0011, y si no, restar 0011 (sumar 1100 o 1101).
+
+Dejamos como ejercicio al lector la comprobación de que la resta con BCD natural puede también hacerse mediante una resta binaria y una instrucción de ajuste del resultado.
+
+
+
 🚧 TODO 🚧: 
 
 
