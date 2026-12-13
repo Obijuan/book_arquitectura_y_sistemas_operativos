@@ -2,9 +2,9 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="332.51465mm"
+   width="253.12032mm"
    height="130.11073mm"
-   viewBox="0 0 332.51462 130.11073"
+   viewBox="0 0 253.12029 130.11073"
    version="1.1"
    id="svg1"
    xml:space="preserve"
@@ -25,33 +25,33 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      inkscape:zoom="0.6698369"
-     inkscape:cx="612.83575"
+     inkscape:cx="548.64102"
      inkscape:cy="290.36919"
      inkscape:window-width="1866"
      inkscape:window-height="1011"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer2"
+     inkscape:current-layer="layer3"
      showguides="true"
      showgrid="false" /><defs
      id="defs1" /><g
      inkscape:groupmode="layer"
      id="layer3"
      inkscape:label="back"
-     transform="translate(77.948112,245.63013)"
+     transform="translate(60.963257,245.63013)"
      style="display:inline"><rect
        style="fill:#ffffff;stroke:none;stroke-width:0.529165;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
        id="rect17"
-       width="332.51465"
+       width="253.12032"
        height="130.11073"
-       x="-77.948112"
+       x="-60.963257"
        y="-245.63013" /></g><g
      inkscape:groupmode="layer"
      id="layer1"
      inkscape:label="img"
      sodipodi:insensitive="true"
-     transform="translate(58.61096,-11.104278)"
+     transform="translate(41.626105,-11.104281)"
      style="display:none"><image
        width="316.9422"
        height="96.555534"
@@ -65,12 +65,12 @@
      id="layer2"
      inkscape:label="draw"
      style="display:inline"
-     transform="translate(77.948112,245.63013)"><rect
+     transform="translate(60.963257,245.63013)"><rect
        style="fill:#000000;stroke:#000000;stroke-width:0.529168;stroke-linecap:square;stroke-linejoin:round"
        id="rect46"
-       width="303.04568"
+       width="229.18132"
        height="88.867851"
-       x="-58.396774"
+       x="-46.546875"
        y="-229.28085" /><text
        xml:space="preserve"
        style="font-size:6.22657px;line-height:1;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
@@ -98,9 +98,9 @@
            id="tspan89">Programa A.4.</tspan></tspan></text><rect
        style="fill:#ffffff;stroke:#000000;stroke-width:0.529165;stroke-linecap:square;stroke-linejoin:round"
        id="rect45"
-       width="305.83878"
+       width="230.7894"
        height="91.184097"
-       x="-63.98288"
+       x="-52.13298"
        y="-234.11087" /><text
        xml:space="preserve"
        style="font-size:6.8489px;line-height:1.4;font-family:Ubuntu;-inkscape-font-specification:Ubuntu;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#000000;stroke:none;stroke-width:0.529166;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0"
@@ -115,12 +115,12 @@
          sodipodi:role="line">dar valores iniciales: RP=0, i=0, bitant=0</tspan><tspan
          style="line-height:1.4;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-38.573811"
-         y="-253.27573"
+         y="-253.27574"
          sodipodi:role="line"
          id="tspan5">hacer lo siguiente mientras i menor o igual que n:</tspan><tspan
          style="line-height:1.4;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-38.573811"
-         y="-243.68729"
+         y="-243.68727"
          sodipodi:role="line"
          id="tspan13">         si bit i del multiplicador es 1 y bitant=0 entonces</tspan><tspan
          style="line-height:1.4;fill:#000000;stroke:none;stroke-width:0.529166"
@@ -130,7 +130,7 @@
          id="tspan24">               sumar el complemento a 2 del multiplicando a RP;</tspan><tspan
          style="line-height:1.4;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-38.573811"
-         y="-224.51035"
+         y="-224.51036"
          sodipodi:role="line"
          id="tspan49">         si bit i del multiplicador es 0 y bitant=1 entonces</tspan><tspan
          style="line-height:1.4;fill:#000000;stroke:none;stroke-width:0.529166"
@@ -145,7 +145,7 @@
          id="tspan43">         bitant = bit i del multiplicador;</tspan><tspan
          style="line-height:1.4;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-38.573811"
-         y="-195.74496"
+         y="-195.74498"
          sodipodi:role="line"
          id="tspan44">         desplazar RP a la derecha propagando bit de signo;</tspan><tspan
          style="line-height:1.4;fill:#000000;stroke:none;stroke-width:0.529166"
@@ -160,6 +160,6 @@
          id="tspan48">el resultado es RP</tspan><tspan
          style="line-height:1.4;fill:#000000;stroke:none;stroke-width:0.529166"
          x="-38.573811"
-         y="-166.97961"
+         y="-166.9796"
          sodipodi:role="line"
          id="tspan42" /></text></g></svg>

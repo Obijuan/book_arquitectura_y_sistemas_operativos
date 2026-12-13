@@ -408,9 +408,36 @@ Como es fácil comprobar, el tiempo de ejecución de este algoritmo depende de c
 
 ### División
 
+Tampoco vamos a detallar los algoritmos de división. Veamos solamente cómo puede especificarse un algoritmo basado en la división con "papel y lápiz" de números binarios positivos. Por ejemplo, para dividir D'103 entre D'5, expresándolos en binario, procedemos así:
 
-🚧 TODO 🚧
+```
+  (Dividendo)      (Divisor)
+  1 1 0 0 1 1 1  │ 1 0 1
+- 1 0 1          ├───────────
+───────          │ 1 0 1 0 0 (cociente)
+  0 0 1 0
+    - 0 0 0
+    ───────
+      0 1 0 1
+      - 1 0 1
+      ───────
+        0 0 0 1
+          - 0 0 0
+          ───────
+            0 0 1 1
+              - 0 0 0
+              ───────
+                0 1 1   (Resto)
+```
 
+De esta forma de proceder puede deducirse el algoritmo del programa A.5, en el que suponemos que el dividendo puede ocupar dos palabras de n bits, P1 y P2; tras la ejecución, se obtiene el cociente en P2 y el resto en P1
+
+![Programa A.5. División de números binarios positivos
+](Programa-A_5_División_nos_binarios_pos.svg)
+
+## A.5 Aritmética binaria con punto flotante
+
+🚧 TODO 🚧: 
 
 
 [^1]: Aunque esta afirmación es general, en adelante nos limitamos a alfabetos con un número reducido de símbolos simples. Dicho de otro modo, no consideraremos la "información multimedia".
