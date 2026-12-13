@@ -579,8 +579,13 @@ La introducción del sistema de numeración binario se atribuye generalmente a L
 
 ## A.9 Orientaciones bibliográficas
 
+Un estudio completo de la teoría de la codificación puede encontrarse en el libro de Hamming (1980). Al lector interesado en un resumen práctico puede resultarle más interesante un libro sobre comunicaciones entre ordenadores, como el de Tanenbaum (1988).
 
-🚧 TODO 🚧: 
+Sobre algoritmos para operaciones aritméticas las referencias clásicas son los libros de Knuth (1968, 1969), y, más recientes, los de Scott (1985) y Swartzlander (1990). Lamagna (1982) describe algoritmos para operaciones más complejas (cálculo de potencias, evaluación de polinomios y multiplicación de polinomios y de matrices). Presentaciones resumidas y con consideraciones sobre las tecnologías de implementación hardware pueden encontrarse en Golberg (1990) y en el Capítulo 4 de Hennesy y Patterson (1994).
+
+El sistema de numeración posicional es el habitual para el diseño de las UAL o de los algoritmos. Pero también se ha estudiado la posible aplicación de otros sistemas, como el de residuos, que tiene potencialidades para conseguir ejecuciones más rápidas (Taylor, 1984).
+
+En D'Cruz *et al.* (1989) puede encontrarse un resumen de los trabajos para la normalización de extensiones del código ASCII a ocho o más bits.
 
 
 [^1]: Aunque esta afirmación es general, en adelante nos limitamos a alfabetos con un número reducido de símbolos simples. Dicho de otro modo, no consideraremos la "información multimedia".
