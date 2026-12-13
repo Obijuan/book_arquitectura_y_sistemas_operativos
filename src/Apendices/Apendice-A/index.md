@@ -499,7 +499,40 @@ Es frecuente que la UAL no tenga cableadas las funciones aritméticas en BCD, pe
 3. Si C=1 (acarreo en la suma de los ocho bits) corrige la suma de los cuatro bits más significativos, sumándole 0110.
 4. Si la suma de esos cuatro bits más significativos está comprendida entre D'10 y D'15 la corrige igualmente, sumándole 0110 y pone C=1.
 
-De este modo
+De este modo, la suma de un número arbitrario de dígitos BCD se hace de ocho en ocho, propagando el acarreo (indicador C), con la instrucción ADDC.B seguida de ADJ. En Algorítmez no existe la instrucción ADDC.B, pero sí ADDC (que suma dieciséis bits). Por esto, en lugar de H se supone la existencia de los indicadores H3, H7 Y H11 (acarreos de las sumas de los bits de pesos 0 a 3, de los bits de pesos 4 a 7 y de los bits de pesos 8 a 11), y lo que hace ADJ es una generalización de lo explicado más arriba: actúa sucesivamente sobre cada uno de los cuatro grupos de cuatro bits, de menor a mayor peso, corrigiendo los resultados y propagando los acarreos.
+
+### Resta
+
+La sustracción utilizzando complemento a 9 o complemento a 10 es similar a la sustracción de números binarios utilizando complemento a 1 o complemento a 2, respectivamente. Veamos algunos ejemplos con el convenio de complemento a 2, respectivamente. Veamos algunos ejemplos con el convenio de complemento a 9, y con los bits más significativos representando al signo: 0000 para positivo y 1001 para negativo (recuérdense los convenios para representar en complemento, explicados en el apartado 4.2):
+
+* *Ejemplo 1*:
+
+![](Math_23.svg)
+
+a)
+
+![](Math_24.svg)
+
+Primer dígito (provisional): 0000; acarreo: 1
+
+b) 
+
+![](Math_25.svg)
+
+Segundo dígito: 0111; acarreo: 1
+
+c) Suma de los bits de signo con el acarreo:
+
+![](Math_26.svg)
+
+Signo: 0000; acarreo: 1
+
+d) corrección del primer dígito:
+
+![](Math_27.svg)
+
+Resultado final: 000001110001
+
 
 🚧 TODO 🚧: 
 
