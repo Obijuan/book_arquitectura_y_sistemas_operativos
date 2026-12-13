@@ -563,6 +563,21 @@ Las operaciones de corrección varían según el código BCD que se utilice. En 
 
 Dejamos como ejercicio al lector la comprobación de que la resta con BCD natural puede también hacerse mediante una resta binaria y una instrucción de ajuste del resultado.
 
+## A.7 Observaciones terminológicas
+
+Hemos utilizado la palabra "codificación" en el sentido amplio que se le da en la teoría de la información. Hay que advertir que en informática es muy frecuente interpretarla en un sentido restringido, para designar el proceso de escribir programas en un determinado lenguaje de máquina o ensamblador (y, a veces, también en un lenguaje de alto nivel). Así, suele decirse "código objeto", o, simplemente, "código", refiriéndose a la codificación en lenguaje de máquina de un determinado algoritmo.
+
+Las siglas "ASCII" y "BCD" provienen, respectivamente, de "American Standard Code for Information Interchange" (norma americana de codificación para el intercambio de información) y "Binary Coded Decimal" (decimal codificado en binario).
+
+La manera de indicar que un número es hexadecimal ("H'..." según las normas IEEE) es muy variable. Por ejemplo, "H'4A" se representa como "0x4A" en el lenguaje C, como "$4A" en Turbo Pascal, como "4AH" en Módula-2, y como "4Ah" en el ensamblador de Microsoft para los microprocesadores 80x86.
+
+## A.8 Notas históricas
+
+El sistema de numeración decimal con posiciones significativas, acompañado de la idea de un símbolo para el cero, tiene una larga historia[^5]. Utilizado por los babilonios y los hindúes hace miles de años, se introdujo en occidente por mediación de los árabes españoles. Otras civilizaciones también inventaron sistemas posicionales: los mayas tenían veinte símbolos y los sumerios sesenta (utilizaban bases veinte y sesenta, respectivamente). La sustracción por adición del complemento tiene igualmente un antecedente milenario: es el método seguido para restar con los ábacos. Pueden encontrarse muchos más datos sobre éstos y otros asuntos relativos a los orígenes remotos de la informática en Corge (1975).
+
+La introducción del sistema de numeración binario se atribuye generalmente a Leibniz, aunque algunos antropólogos lo han encontrado en tribus de Australia, Africa y Nueva Guinea. En cualquier caso, su aplicación al cálculo mecánico fue estudiada por los franceses Valtat (1936) y Couffignas del alemán Zuse (apartado 1.7), en 1939 (Zuse, 1962). Estas máquinas utilizaban la representación en punto flotante, pero el primero en introducir tal representación para el cálculo automático (aunque en decimal) fue torres Quevedo (1914). Curiosamente, von Neumann, que abogab a por el sistema binario para las aplicaciones de cálculo científico en contra de la "tradicción" de las máquinas de las máquinas calculadoras diseñadas en Norteamérica de trabajar en decimal, no era partidario del punto flotante.  (Evidentemente, su longitud de palabra de cuarenta bits le bastaba para representar en punto fijo las magnitudes que necesitaba tratar).
+
+## A.9 Orientaciones bibliográficas
 
 
 🚧 TODO 🚧: 
@@ -575,3 +590,5 @@ Dejamos como ejercicio al lector la comprobación de que la resta con BCD natura
 [^3]: En realidad, no hace falta sumar: basta con la operación "OR exclusivo" (apartado B.2).
 
 [^4]: De aquí el interés de la instrucción SHRA (desplazamiento aritmético a la derecha, figura 4.7).
+
+[^5]: Suele decirse que la elección de diez como base de numeración se explica por el hecho de que el hombre tiene diez dedos en sus manos. Sin embargo, esto no nos conduciría a elegir la base diez, sino la once.
